@@ -6,11 +6,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nieee/dsh-aurora-theme.git"
+    "url": "git+https://github.com/niesong520/dsh-aurora-theme.git"
   },
-  "homepage": "https://github.com/nieee/dsh-aurora-theme#readme",
+  "homepage": "https://github.com/niesong520/dsh-aurora-theme#readme",
   "bugs": {
-    "url": "https://github.com/nieee/dsh-aurora-theme/issues"
+    "url": "https://github.com/niesong520/dsh-aurora-theme/issues"
   },
   "type": "module",
   "exports": {
