@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="aurora-icon-a" x1="7" y1="6" x2="27" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C6CF0"/>
+      <stop offset="1" stop-color="#3BC9B8"/>
+    </linearGradient>
+    <linearGradient id="aurora-icon-b" x1="11" y1="28" x2="29" y2="9" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9B8CFF"/>
+      <stop offset="1" stop-color="#5B4FE8"/>
+    </linearGradient>
+  </defs>
+  <path d="M8 24.5C8 15.4 15.2 8 24.2 8c2.2 0 4.2.5 6 1.5-2.6 8.9-10.4 15-20.2 15Z" fill="url(#aurora-icon-a)"/>
+  <path d="M8 27.5c3.5-7.7 10.4-13 19.2-13 1.4 0 2.7.2 4 .5-3.3 7-9.6 12-19.9 12.5Z" fill="url(#aurora-icon-b)" fill-opacity=".82"/>
+  <circle cx="26.5" cy="10.5" r="2.2" fill="#E9E6FF"/>
+</svg>
